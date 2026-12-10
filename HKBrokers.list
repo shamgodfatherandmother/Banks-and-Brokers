@@ -80,6 +80,7 @@ DOMAIN-SUFFIX,schwabnetwork.com
 DOMAIN-SUFFIX,thinkorswim.com
 DOMAIN-SUFFIX,tos.mx
 DOMAIN-SUFFIX,tdameritrade.com
+DOMAIN,charlesschwab.data.adobedc.net
 IP-ASN,6949,no-resolve
 
 # > 富途 / 腾讯云券商行情与交易网段（53 条，社区共同验证）
