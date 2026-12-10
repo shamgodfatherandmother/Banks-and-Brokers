@@ -63,8 +63,9 @@ DOMAIN-SUFFIX,cm-chiefgroup.com
 
 # > 第一证券 Firstrade
 DOMAIN-SUFFIX,firstrade.com
+DOMAIN-SUFFIX,firstrade.net
 
-# > 嘉信理财 Charles Schwab
+# > 嘉信理财 Charles Schwab & thinkorswim
 DOMAIN-SUFFIX,schwab.com
 DOMAIN-SUFFIX,schwab.com.hk
 DOMAIN-SUFFIX,schwab.com.cn
@@ -74,7 +75,12 @@ DOMAIN-SUFFIX,aboutschwab.com
 DOMAIN-SUFFIX,schwabassetmanagement.com
 DOMAIN-SUFFIX,schwabcdn.com
 DOMAIN-SUFFIX,schwabplan.com
+DOMAIN-SUFFIX,schwabapi.com
+DOMAIN-SUFFIX,schwabnetwork.com
 DOMAIN-SUFFIX,thinkorswim.com
+DOMAIN-SUFFIX,tos.mx
+DOMAIN-SUFFIX,tdameritrade.com
+IP-ASN,6949,no-resolve
 
 # > 富途 / 腾讯云券商行情与交易网段（53 条，社区共同验证）
 IP-CIDR,1.14.242.0/23,no-resolve
