@@ -1,28 +1,28 @@
-# HSBC HK、Reward+、PayMe、ZA Bank 众安银行
+# HSBC HK & Reward+
 DOMAIN-SUFFIX,hsbc.com.hk
-# PayMe 收款链接使用独立域名
 DOMAIN-SUFFIX,payme.hsbc
-
-# 汇丰银行
-DOMAIN-SUFFIX,liveperson.net
-DOMAIN-SUFFIX,we-stats.com
-
-# 香港官网使用的汇丰集团 WAF 主机；其他地区的汇丰网站也可能使用
 DOMAIN,hsbc.edge.sdk.awswaf.com
-
-# 可选：汇丰集团基础设施。仅在请求日志出现对应主机时考虑启用
 DOMAIN-SUFFIX,vv1865.com
-
-# 可选：社区规则收录的 AppDynamics 共享主机。启用后其他 App 访问它也会匹配
 DOMAIN,mobile.eum-appdynamics.com
+DOMAIN-SUFFIX,we-stats.com
+DOMAIN-SUFFIX,online-metrix.net
+DOMAIN-SUFFIX,zimperium.com
+DOMAIN-SUFFIX,liveperson.net
+DOMAIN-SUFFIX,lpsnmedia.net
+DOMAIN,cdnhsbcrhostorage.azureedge.net
+DOMAIN,res.eunoia.asia
 
-# 银行、保险及投资入口；静态资源
+# ZA Bank（域名 + App 裸 IP 直连兜底）
 DOMAIN-SUFFIX,za.group
 DOMAIN-SUFFIX,zainvest.group
 DOMAIN-SUFFIX,zaticdn.com
 DOMAIN-SUFFIX,za.insure
-
-# 社区清单收录的 ZA 服务与投资主机
 DOMAIN-SUFFIX,zajourney.com
 DOMAIN,bank-stock.zafinsvc.com
 DOMAIN,bank-sbsmarket.zafinsvc.com
+IP-CIDR,170.33.0.149/32,no-resolve
+IP-CIDR,170.33.13.114/32,no-resolve
+IP-CIDR,47.57.1.129/32,no-resolve
+IP-CIDR,47.57.136.53/32,no-resolve
+IP-CIDR,47.75.104.29/32,no-resolve
+IP-CIDR,47.75.111.205/32,no-resolve
