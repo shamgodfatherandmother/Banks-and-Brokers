@@ -1,0 +1,12 @@
+# ZA Bank 众安银行 · 投资与保险
+# 银行、保险及投资入口；静态资源
+DOMAIN-SUFFIX,za.group
+DOMAIN-SUFFIX,zainvest.group
+DOMAIN-SUFFIX,zaticdn.com
+
+# 社区清单收录的 ZA 服务与投资主机
+# https://github.com/StricklandF/Filter/blob/main/ZABHK.list
+# https://github.com/ForestofTime/Surge/blob/main/Rule/ZABANK.list
+DOMAIN-SUFFIX,zajourney.com
+DOMAIN,bank-stock.zafinsvc.com
+DOMAIN,bank-sbsmarket.zafinsvc.com

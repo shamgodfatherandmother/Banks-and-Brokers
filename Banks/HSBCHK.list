@@ -1,0 +1,15 @@
+# HSBC HK 汇丰香港 · 个人理财、Reward+、PayMe
+DOMAIN-SUFFIX,hsbc.com.hk
+# PayMe 收款链接使用独立域名
+DOMAIN-SUFFIX,payme.hsbc
+
+# 香港官网使用的汇丰集团 WAF 主机；其他地区的汇丰网站也可能使用
+DOMAIN,hsbc.edge.sdk.awswaf.com
+
+# 可选：汇丰集团基础设施。仅在请求日志出现对应主机时考虑启用
+# https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
+# DOMAIN-SUFFIX,vv1865.com
+
+# 可选：社区规则收录的 AppDynamics 共享主机。启用后其他 App 访问它也会匹配
+# https://github.com/LingJingMaster/Shadowrocket-Rules/blob/main/HSBC_HK.list
+# DOMAIN,mobile.eum-appdynamics.com
