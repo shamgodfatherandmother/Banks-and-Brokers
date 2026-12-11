@@ -1,0 +1,28 @@
+# HSBC HK & Reward+
+DOMAIN-SUFFIX,hsbc.com.hk
+DOMAIN-SUFFIX,payme.hsbc
+DOMAIN,hsbc.edge.sdk.awswaf.com
+DOMAIN-SUFFIX,vv1865.com
+DOMAIN,mobile.eum-appdynamics.com
+DOMAIN-SUFFIX,we-stats.com
+DOMAIN-SUFFIX,online-metrix.net
+DOMAIN-SUFFIX,zimperium.com
+DOMAIN-SUFFIX,liveperson.net
+DOMAIN-SUFFIX,lpsnmedia.net
+DOMAIN,cdnhsbcrhostorage.azureedge.net
+DOMAIN,res.eunoia.asia
+
+# ZA Bank（域名 + App 裸 IP 直连兜底）
+DOMAIN-SUFFIX,za.group
+DOMAIN-SUFFIX,zainvest.group
+DOMAIN-SUFFIX,zaticdn.com
+DOMAIN-SUFFIX,za.insure
+DOMAIN-SUFFIX,zajourney.com
+DOMAIN,bank-stock.zafinsvc.com
+DOMAIN,bank-sbsmarket.zafinsvc.com
+IP-CIDR,170.33.0.149/32,no-resolve
+IP-CIDR,170.33.13.114/32,no-resolve
+IP-CIDR,47.57.1.129/32,no-resolve
+IP-CIDR,47.57.136.53/32,no-resolve
+IP-CIDR,47.75.104.29/32,no-resolve
+IP-CIDR,47.75.111.205/32,no-resolve
